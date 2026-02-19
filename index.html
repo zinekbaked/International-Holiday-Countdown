@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>International Holiday Countdown</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>International Holiday Countdown</h1>
+
+    <div class="countries">
+      <button class="country-btn active" data-code="CZ">🇨🇿 CZ</button>
+      <button class="country-btn" data-code="US">🇺🇸 US</button>
+      <button class="country-btn" data-code="DE">🇩🇪 DE</button>
+    </div>
+
+    <div class="panel">
+      <div class="row">
+        <span class="label">Nejbližší svátek:</span>
+        <span id="holidayName" class="value">Načítám...</span>
+      </div>
+
+      <div class="row">
+        <span class="label">Datum:</span>
+        <span id="holidayDate" class="value">-</span>
+      </div>
+
+      <div class="countdown" id="countdown">
+        <div class="big" id="cdText">-- : -- : -- : --</div>
+        <div class="small">Dny : Hodiny : Minuty : Sekundy</div>
+      </div>
+
+      <div id="status" class="status"></div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
